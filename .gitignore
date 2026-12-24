@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+
+# Financial data: raw statement text and the transaction ledger stay local only
+statement_pages.json
+data/seed*.json
+data/seed*.json.gz
+finance-dashboard-public/data/
+finance-dashboard-protected/data/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key

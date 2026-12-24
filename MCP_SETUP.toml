@@ -1,0 +1,19 @@
+[mcp_servers.openbudget]
+url = "https://api.openbudget.sh/mcp"
+
+# Preferred current feed. Connect with Era OAuth in Codex; no API key here.
+[mcp_servers.era]
+url = "https://context.era.app/mcp"
+
+[mcp_servers.bankbridge]
+url = "https://bankbridge.money/api/mcp"
+
+[mcp_servers.openfinance-tech]
+url = "https://api.openfinance.tech/agent/mcp"
+# This is a trading MCP, not the bank-data product at openfinance.sh.
+
+[mcp_servers.banksync]
+url = "https://mcp.banksync.io"
+
+[mcp_servers.banksync.env_http_headers]
+X-API-Key = "BANKSYNC_API_KEY"
